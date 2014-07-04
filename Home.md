@@ -127,7 +127,7 @@ You can setup the development environment with Eclipse.
 2. Convert Oliot-fc Maven project to Eclipse project  
 `$ mvn eclipse:eclipse`
 
-![fc-img4](images/oliot-fc-img4.png)
+![fc-img4](wiki/images/oliot-fc-img4.png)
 
 
 3. Import as Existing Project in Eclipse  
