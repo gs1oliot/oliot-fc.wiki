@@ -46,7 +46,7 @@ You can install the Oliot-fc server as follows.
 ### Reader Initiated Connection
 If you want your RFID readers to connect to the Filtering and Collection (F&C) server in a reader-initiated way, you have to do it before you configure. The following example is Motorola FX7400 case.  
 
-![fc-img1](images/oliot-fc-img1.gif)
+![fc-img1](wiki/images/oliot-fc-img1.gif)
 
 If you want to modify an accepting port, please refer to the following file  
 `$CATALINA_HOME/webapps/fc-server-{VERSION}/WEB-INF/classes/LLRPAdaptorConfig.properties`
@@ -71,7 +71,7 @@ You can launch Java Swing-based fc-client by the following.
 `$ cd fc-client-1.0.0`  
 `$ java –jar fc-client-1.0.0.jar` 
 
-![fc-img2](images/oliot-fc-img2.png)
+![fc-img2](wiki/images/oliot-fc-img2.png)
 
 You can select 5 APIs by selecting tabs. In each tab, you can select commands in the combo box. Depending on the command you select, different UIs are displayed.  
 For example, you want to define an event cycle, you have to specify the name of the event cycle and the file path of ECSpec xml file.
@@ -113,7 +113,7 @@ You now got the Oliot-fc source code in the subdirectory ‘oliot-fc’. Move to
 Oliot-fc is Maven project, so you can compile it with maven command. The following command is for cleaning up binaries, building up new binaries, and installing them to the maven local repository.  
 `$ mvn clean install`
 
-![fc-img3](images/oliot-fc-img3.png)
+![fc-img3](wiki/images/oliot-fc-img3.png)
 
 You can check compiled binaries in the following directories.  
 `fc-server/target/fc-server-{version}.war`
@@ -133,19 +133,19 @@ You can setup the development environment with Eclipse.
 3. Import as Existing Project in Eclipse  
 You can import the converted project in the Eclipse IDE.
 
-![fc-img5](images/oliot-fc-img5.png)
+![fc-img5](wiki/images/oliot-fc-img5.png)
 
-![fc-img6](images/oliot-fc-img6.png)
+![fc-img6](wiki/images/oliot-fc-img6.png)
 
 If you successfully imported, the project explorer displays the 4 projects as follows without any compilation error.
 
 
-![fc-img7](images/oliot-fc-img7.png)
+![fc-img7](wiki/images/oliot-fc-img7.png)
 
 ### Source Code Structure
 Oliot-fc server is designed as follows.
 
-![fc-img8](images/oliot-fc-img8.png)
+![fc-img8](wiki/images/oliot-fc-img8.png)
 
 #### HTTP/SOAP Endpoint  
 At HTTP/SOAP Endpoint part, there is a logic to process 5 APIs of ALE requests. Each request is checked by Access Control whether client identity has enough authority to execute the API. If so, the request is sent to components which are responsible for processing the request.
