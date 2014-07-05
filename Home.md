@@ -79,6 +79,7 @@ The following 5 methods are for creating ALE service proxies.
 `createAleac(String address)`
 
 After proxy creation, you can call ALE methods to the proxy. For example,
+
 `List<String> listEC = ale.getECSpecNames(new org.fosstrak.ale.wsdl.ale.epcglobal.EmptyParms()).getString();`
 
 
