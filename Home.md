@@ -64,17 +64,24 @@ Then, change the following in the file above (LLRPAdaptorConfig.properties). You
 You have to check prerequisite before you start.  
 JVM installed
 
-You can launch Java Swing-based fc-client by the following.  
-1. Download oliot-fc client file (the archive file with dependencies) from http://gs1oliot.github.io/oliot-fc/fc-client-1.0.0-bin-with-dependencies.tar.gz  
-2. Extract the downloaded file  
-3. Execute the file (fc-client-1.0.0/fc-client-1.0.0.jar) with the following command  
-`$ cd fc-client-1.0.0`  
-`$ java –jar fc-client-1.0.0.jar` 
+You can call ALE APIs programmatically referring to the API example.
+`fc-client/src/main/java/kr/ac/kaist/resl/ApiExampleWithLogin.java`
 
-![fc-img2](wiki/images/oliot-fc-img2.png)
+In order to execute it, you need Maven dependencies of fc-client project. Please refer to the dependency part of fc-client/pom.xml.
 
-You can select 5 APIs by selecting tabs. In each tab, you can select commands in the combo box. Depending on the command you select, different UIs are displayed.  
-For example, you want to define an event cycle, you have to specify the name of the event cycle and the file path of ECSpec xml file.
+The following 5 methods are for creating ALE service proxies.
+`createAle(String address)`
+`createAlecc(String address)`
+`createAletm(String address)`
+`createAlelr(String address)`
+`createAleac(String address)`
+
+After proxy creation, you can call ALE methods to the proxy. For example,
+`List<String> listEC = ale.getECSpecNames(new org.fosstrak.ale.wsdl.ale.epcglobal.EmptyParms()).getString();`
+
+
+
+
 
 ### Configure Logical Reader Using LRSpec XML
 There are two ways to define Logical Reader XML. One is to define a physical reader to a logical reader, and the other is to define several logical readers to a composite logical reader. The former example is at http://gs1oliot.github.io/oliot-fc/LRSpec_Physical.xml. MAC address or EPC of LLRP Reader should be specified in PhysicalReaderId property.  
