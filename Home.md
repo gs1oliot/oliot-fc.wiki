@@ -81,7 +81,7 @@ You can call ALE APIs programmatically referring to the API example.
 
 In order to execute it, you need Maven dependencies of fc-client project. Please refer to the dependency part of fc-client/pom.xml.
 
-Refer to static member String `userId`, and `password`. They are used for login. The default password of admin is `admin` and `1111`. If you need to login with another username and password, please change them to others.
+Refer to static member String `userId`, and `password`. They are used for login. The default password of admin is `admin` and `1111`. If you need to login with another username and password, please change them to others. (You can set admin password in adminPassword property of the file fc-server/src/main/resources/ale.properties)
 
 The following 5 methods are for creating ALE service proxies.
 
