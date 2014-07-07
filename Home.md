@@ -46,8 +46,8 @@ User Guide
 ----------
 ### Server Installation
 You have to check prerequisite before you start.  
-JVM installed  
-Tomcat installed  
+* JVM installed  
+* Tomcat installed  
 
 You can install the Oliot-fc server as follows.  
 1. Download oliot-fc web archive file (.war) from http://gs1oliot.github.io/oliot-fc/fc-server-1.0.0.war  
@@ -73,7 +73,7 @@ Then, change the following in the file above (LLRPAdaptorConfig.properties). You
 
 ### Configure Server using Client
 You have to check prerequisite before you start.  
-JVM installed
+* JVM installed
 
 You can call ALE APIs programmatically referring to the API example.
 
@@ -116,6 +116,27 @@ An example of TMFixedFieldListSpec is at http://gs1oliot.github.io/oliot-fc/TMFi
 Components of CCSpec are similar to ECSpec. The difference is that we specify the writing operation. 
 The example is at http://gs1oliot.github.io/oliot-fc/CCSpec.xml. In cmdSpec parts, we can specify the writing operation. This CCSpec means that we will write the data ffaa ffaa aaff aaff to the 8-byte tag memory whose address is located in memory bank 3 and offset 0.
 (According to the ALE specification, @3.4.0 should have meant 4 bit memory. We developed according to the specific physical reader, so the result may be different)
+
+### Access Control Using External Fortress RBAC Server
+
+if $CATALINA_HOME/webapps/fc-server-{VERSION}/WEB-INF/classes/ale.properties has the following attribute,
+
+`fortress.enable=false`
+
+then, Access Control API works based on the local role based access controller. In this case, we can use the attribute
+
+`admin.password=1111`
+
+to configure admin password.
+
+
+If the attribute fortress.enable is set to true, then the access control information is retrieved from the external Fortress RBAC server. The setting for the server is at `$CATALINA_HOME/webapps/fc-server-{VERSION}/WEB-INF/classes/fortress.properties` You can specify the server IP and port number using the attribute `host` and `port`, respectively.
+
+
+
+
+
+
 
 Developer Guide
 ---------------
