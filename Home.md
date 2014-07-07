@@ -66,7 +66,7 @@ Then, change the following to another one.
 `readerAcceptorPort=5084`
 
 Oliot Filtering and Collection server will define LLRP specifications to LLRP Readers when they connect. If you want to configure LLRP specifications as you want, please put your customized LLRP specification files to the following directory.  
-`$CATALINA_HOME/webapps/fc-server-{VERSION}//WEB-INF/classes/llrp/`
+`$CATALINA_HOME/webapps/fc-server-{VERSION}/WEB-INF/classes/llrp/`
 
 Then, change the following in the file above (LLRPAdaptorConfig.properties). You can specify names of LLRP specification files. They are defined in the order they are placed.  
 `llrpSpecFiles=SET_READER_CONFIG_KEEPALIVE.xml, DELETE_ROSPEC1.xml, ADD_ROSPEC1.xml, DELETE_ACCESSSPEC3.xml, ADD_ACCESSSPEC3.xml, ENABLE_ACCESSSPEC3.xml, ENABLE_ROSPEC1.xml`
@@ -81,7 +81,7 @@ You can call ALE APIs programmatically referring to the API example.
 
 In order to execute it, you need Maven dependencies of fc-client project. Please refer to the dependency part of fc-client/pom.xml.
 
-Refer to static member String `userId`, and `password`. They are used for login. The default password of admin is `admin` and `1111`. If you need to login with another username and password, please change them to others. (You can set admin password in adminPassword property of the file fc-server/src/main/resources/ale.properties)
+Refer to static member String `userId`, and `password`. They are used for login. The default password of admin is `admin` and `1111`. If you need to login with another username and password, please change them to others. (You can set admin password in adminPassword property of the file $CATALINA_HOME/webapps/fc-server-{VERSION}/WEB-INF/classes/ale.properties)
 
 The following 5 methods are for creating ALE service proxies.
 
