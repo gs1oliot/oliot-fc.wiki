@@ -123,9 +123,9 @@ This section is for the developers.
 
 ### Download & Compilation
 You have to check prerequisite before you start.  
-JVM installed  
-Git installed  
-Maven installed  
+* JVM installed  
+* Git installed  
+* Maven installed  
 
 You can download the source code of Oliot-fc from the Github repository via the git command ‘git clone’  
 `$ git clone https://github.com/gs1oliot/oliot-fc.git`
