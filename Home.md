@@ -133,7 +133,20 @@ to configure admin password.
 If the attribute fortress.enable is set to true, then the access control information is retrieved from the external Fortress RBAC server. The setting for the server is at `$CATALINA_HOME/webapps/fc-server-{VERSION}/WEB-INF/classes/fortress.properties` You can specify the server IP and port number using the attribute `host` and `port`, respectively.
 
 
+When you set up the Fortress RBAC server, you can install Fortress to Linux server using http://www.jts.us/iamfortress/guides/README-QUICKSTART.html. After installation of Fortress, you can start and stop Fortress daemon using the command
 
+`sudo ./b.sh start-slapd`
+`sudo ./b.sh stop-slapd`
+
+After that, you should configure the Fortress server using Apache Directory. You can connect to it with the following arguments.
+
+BIND DN or user: cn=Manager,dc=jts,dc=us
+Bind password: secret
+
+
+You should add ou=fc-server below ou=OS-P and ou=fc-client below ou=OS-U as follows.
+
+![thumbnail](wiki/images/fortress-setting.png)
 
 
 
