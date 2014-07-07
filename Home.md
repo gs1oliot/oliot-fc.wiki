@@ -146,7 +146,7 @@ Bind password: secret
 
 You should add ou=fc-server below ou=OS-P and ou=fc-client below ou=OS-U as follows.
 
-![thumbnail](wiki/images/fortress-setting.png)
+![thumbnail](wiki/images/fortress_setting.png)
 
 
 
