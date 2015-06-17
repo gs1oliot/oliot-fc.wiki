@@ -74,6 +74,7 @@ Then, change the following in the file above (LLRPAdaptorConfig.properties). You
 ### Configure Server using Client
 You have to check prerequisite before you start.  
 * JVM installed
+* Set Oliot Development Environment (From Developer Guide)
 
 You can call ALE APIs programmatically referring to the API example.
 
